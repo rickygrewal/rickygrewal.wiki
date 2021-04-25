@@ -1,0 +1,19 @@
+Procedural Posture
+Petitioner mouthwash manufacturer sought a writ of mandate to overturn an order by respondent, the Los Angeles County Superior Court, California, that certified a class action filed by real party in interest class representative, who asserted causes of action for breach of express warranty, false advertising under Bus. & Prof. Code, § 17500 et seq., and unfair business practices under Bus. & Prof. Code, § 17200 et seq.
+
+
+A [civil litigation attorney](https://california-business-lawyer-corporate-lawyer.com/civil-litigation-attorney-and-trial-attorney/) will help you with filing a legal claim or with defending a lawsuit. The class representative alleged that the manufacturer marketed its mouthwash in a misleading manner by indicating the use of the mouthwash could replace the use of dental floss in reducing plaque and gingivitis. The trial court certified a class of all persons who purchased the mouthwash in the state from June 2004 through January 7, 2005. The instant court concluded that Proposition 64 required private representative actions to satisfy the procedural requirements applicable to class actions. In order to meet the community of interest requirement of Code Civ. Proc., § 382, which required the class representative to have claims typical of the class, it was insufficient if the class representative alone suffered injury in fact and lost money or property as a result of the unfair competition or false advertising. The class members also had to suffer injury in fact and lose money or property as a result of the violation. The injury in fact requirement meant that a plaintiff had to actually rely on the misrepresentation in entering into the transaction. In view of the changes in the law brought about by Proposition 64, the class definition was overbroad and had to be set aside.
+
+Outcome
+A peremptory writ of mandate was issued, directing the trial court to vacate its order granting plaintiff's motion for class certification and to enter a new and different order denying the motion.
+
+
+Procedural Posture
+Respondent, the Los Angeles County Superior Court, California, entered an order certifying a class action filed by real party in interest consumer against petitioner mouthwash manufacturer. The consumer brought his complaint pursuant to the Unfair Competition Law (UCL), Bus. & Prof. Code, § 17200 et seq., and the False Advertising Law, Bus. & Prof. Code, § 17500 et seq. The manufacturer sought a writ of mandate to overturn the order.
+
+Overview
+The consumer alleged the manufacturer marketed its mouthwash in a misleading manner by representing the use of mouthwash could replace the use of dental floss in reducing plaque and gingivitis. The court held that the class was grossly overbroad because many class members, if not most, were never exposed to the alleged misrepresentations and were not entitled to restitution. Large numbers of class members were never exposed to the "as effective as floss" labels or television commercials. As to such consumers, there was absolutely no likelihood they were deceived by the alleged false or misleading advertising or promotional campaign. With respect to perhaps a majority of class members, there was no doubt the manufacturer did not obtain any money by means of the alleged UCL violation. Also, the consumer was an inadequate class representative. Because the various commercials and labels contained different language, with some expressly advising consumers to continue flossing, the consumer's testimony as to his reaction to the mouthwash's red label was not probative of his, or absent class members', reaction to different language contained in television commercials and other labels.
+
+Outcome
+A peremptory writ of mandate was issued directing the trial court to vacate its order granting the consumer's motion for class certification and to enter a new and different order denying the motion.
+
